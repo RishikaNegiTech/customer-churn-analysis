@@ -3,6 +3,9 @@
 A beginner-friendly, end-to-end **Data Analyst portfolio project** that explores why telecom customers cancel their service (churn), visualizes the key patterns, trains and honestly evaluates machine learning models to flag at-risk customers, and serves the insights through an interactive **Streamlit dashboard**.
 
 Built with **Python**, **pandas**, **scikit-learn**, **matplotlib/seaborn**, and **Streamlit**.
+## Live Dashboard
+
+[Launch Customer Churn Analysis Dashboard](https://customer-churn-rishika.streamlit.app)
 
 ---
 
